@@ -1,0 +1,1 @@
+Welcome to the Nimble game system for [Foundry Virtual Tabletop (FVTT)](https://foundryvtt.com/). In this wiki you will find detailed information on the specifics of the Nimble game system for players, game masters, and developers. You can find the pages listed in the pages navigation bar.
